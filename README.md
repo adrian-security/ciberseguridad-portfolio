@@ -15,9 +15,15 @@ Desarrollar habilidades prácticas en seguridad informática y acceder a un pues
 - OSINT básico aplicado a la seguridad
 
 ## Certificaciones y cursos
-- Google Certificado Profesional de Ciberseguridad
+- Google Certificado Profesional de Ciberseguridad. 
+https://coursera.org/share/c33c8a281a38e1c2026cfe36bd49d4a2
+
 - Cisco – Introducción a la ciberseguridad
+https://www.credly.com/badges/4e915c59-563b-459f-b1a5-a5016ceea7b8
+
 - Cisco – Conceptos básicos de redes
+https://www.credly.com/badges/00bac85a-5746-4db4-a1a3-c3f8dc0b8ed7
+
 - Cisco – Dispositivos de Red y Configuración Inicial  (en curso) 
 
 
