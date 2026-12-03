@@ -18,13 +18,17 @@ Desarrollar habilidades prácticas en seguridad informática y acceder a un pues
 - Google Certificado Profesional de Ciberseguridad. 
 https://coursera.org/share/c33c8a281a38e1c2026cfe36bd49d4a2
 
-- Cisco – Introducción a la ciberseguridad
+- Cisco – Introducción a la ciberseguridad.
 https://www.credly.com/badges/4e915c59-563b-459f-b1a5-a5016ceea7b8
 
-- Cisco – Conceptos básicos de redes
+- Cisco – Conceptos básicos de redes.
 https://www.credly.com/badges/00bac85a-5746-4db4-a1a3-c3f8dc0b8ed7
 
-- Cisco – Dispositivos de Red y Configuración Inicial  (en curso) 
+- Google AI Essentials.
+https://coursera.org/share/6bcd9c214d80b80a9332cf9f3290832f
+
+
+- Cisco – Dispositivos de Red y Configuración Inicial.  (en curso) 
 
 
 ## Plataformas de práctica
