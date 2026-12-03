@@ -16,6 +16,8 @@ Está formada por **32 bits**, divididos en cuatro octetos de 8 bits.
 
 Se representa mediante cuatro números decimales separados por puntos.
 
+![IPv4](imagenes/IPv4.jpg)
+
 Ejemplo:
 
 `192.168.1.25`
@@ -35,6 +37,8 @@ Cada octeto puede representar 256 valores diferentes, ya que utiliza 8 bits.
 IPv6 se desarrolló para disponer de un espacio de direcciones mucho mayor que IPv4.
 
 Está formada por **128 bits** y se representa mediante ocho grupos hexadecimales separados por dos puntos.
+
+![IPv6](imagenes/IPv6.jpg)
 
 Ejemplo:
 
@@ -67,6 +71,8 @@ Es una dirección utilizada para identificar una conexión o interfaz en el espa
 
 Una red doméstica normalmente utiliza IP privadas para los dispositivos y una dirección externa para su conexión a Internet.
 
+![IP-publica](imagenes/IP-publica.jpg)
+
 ## 5. NAT
 
 NAT (*Network Address Translation*) es un mecanismo que permite traducir direcciones IP entre redes.
@@ -74,6 +80,9 @@ NAT (*Network Address Translation*) es un mecanismo que permite traducir direcci
 En redes domésticas, permite que varios dispositivos con IP privadas compartan una conexión externa.
 
 NAT no es un firewall por sí mismo.
+
+![NAT](imagenes/NAT.jpg)
+
 
 ## 6. IP estática e IP dinámica
 
@@ -83,11 +92,15 @@ Dirección configurada para mantenerse fija, salvo cambios de configuración.
 
 Se suele utilizar en servidores, impresoras o dispositivos de infraestructura.
 
+![IP estatica](imagenes/IP-estatica.jpg)
+
 ### IP dinámica
 
 Dirección asignada automáticamente, normalmente mediante DHCP.
 
 Puede cambiar con el tiempo o cuando se renueva la asignación.
+
+![IP dinamica](imagenes/IP-dinamica.jpg)
 
 ## 7. Direcciones especiales
 
